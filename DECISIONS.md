@@ -172,3 +172,9 @@ the live site. The Stripe diagram (Scenario 2) is the sample, shown in Series 1,
 it came from, with the question pre-filled ("How does a pipeline catch refunds without breaking
 history?") and the other two marked "DRAFT, edit me". The Scenario 2 Mission File stays as it is
 for now, while Mission Files waits on her rethink.
+
+## 2026-12-18: CDEBite data platform added to Projects, shown first
+New project card for the CDE capstone, linking to the public repo, with the "Still building" tag.
+Shown first (order 0) because it will be the first project finished (due 2026-12-23).
+The stack lists only the tools used so far (Python, SQL, AWS, DuckDB) and grows as it is built,
+so the card never claims a tool that isn't in the repo yet. Summary approved as drafted.
