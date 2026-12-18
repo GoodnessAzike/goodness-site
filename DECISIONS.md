@@ -178,3 +178,10 @@ New project card for the CDE capstone, linking to the public repo, with the "Sti
 Shown first (order 0) because it will be the first project finished (due 2026-12-23).
 The stack lists only the tools used so far (Python, SQL, AWS, DuckDB) and grows as it is built,
 so the card never claims a tool that isn't in the repo yet. Summary approved as drafted.
+
+## 2026-12-18: Added wrangler.jsonc so Cloudflare stops auto-configuring the site
+The CDEBite card deploy failed on Cloudflare (local build was fine). Cause: with no Wrangler config
+in the repo, Cloudflare's deploy auto-configured the site and installed @astrojs/cloudflare, whose
+new version 15.0.0 refuses that setup. This is a fully static site, so it needs no adapter
+(Cloudflare's own Astro guide says so). The new wrangler.jsonc says: build with `npm run build`,
+upload `./dist`. Tested with `wrangler deploy --dry-run`.

@@ -1,0 +1,13 @@
+// Cloudflare deploy settings for this static site.
+// Having this file stops Cloudflare from auto-configuring the project
+// (its auto-setup adds an adapter this static site doesn't need).
+{
+  "name": "goodness-site",
+  "compatibility_date": "2026-12-18",
+  "build": {
+    "command": "npm run build"
+  },
+  "assets": {
+    "directory": "./dist"
+  }
+}
